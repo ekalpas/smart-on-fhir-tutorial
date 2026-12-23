@@ -1,10 +1,9 @@
 source 'https://rubygems.org'
 
-# Middleman
-gem 'middleman', '~>4.0.0'
-gem 'middleman-gh-pages', '~> 0.0.3'
-gem 'middleman-syntax', '~> 2.1.0'
-gem 'middleman-autoprefixer', '~> 2.7.0'
-gem "middleman-sprockets", "~> 4.0.0.rc"
-gem 'rouge', '~> 1.10.1'
-gem 'redcarpet', '~> 3.3.2'
+gem 'middleman', '~> 4.6', '>= 4.6.3'
+gem 'middleman-gh-pages', '~> 0.4'
+gem 'middleman-syntax', '~> 3.6'
+gem 'middleman-autoprefixer', '~> 3.0'
+gem 'middleman-sprockets', '~> 4.1'
+gem 'rouge', '>= 4.5', '< 6'
+gem 'redcarpet', '~> 3.6', '>= 3.6.1'
